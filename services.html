@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viiewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    </head>
+    <body>
+        <!----------------Header---------------->
+        <header class="header">
+            <a href="#"><img src="./IMAGES/ana-removebg-preview.png" alt="logo"></a>
+            <div class="navMenu" id="navMenu">
+                <i class='bx  bx-window-close' onclick="closeMenu()" ></i>  
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class='bx  bx-menu' onclick="openMenu()" ></i> 
+        </header>
+
+        <!----------------------------sub-header session----------------------------------------->
+        <section class="sub-header" id="sub-header">
+            <h1><span>My</span> Services</h1>
+        </section>
+
+        <!------------------Sevices Session--------------------->
+        <section class="services" id="services">
+        <div class="text-title">
+            <h2><span>What I</span> Do?</h2>
+        </div>
+        <div class="services-content">
+            <div class="box">
+                <div class="icons">
+                    <i class='bx  bx-code'  ></i> 
+                </div>
+                <h3>Data Analysis </h3>
+                <p>We analyis all form of data to make decison making easy and make work flow efficiently</p>
+                <a href="" class="btn">Start a project</a>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <i class='bx  bx-devices'  ></i> 
+                </div>
+                <h3>Data Entry </h3>
+                <p>We analyis all form of data to make decison making easy and make work flow efficiently</p>
+                <a href="" class="btn">Start a project</a>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <i class='bx  bx-pen'  ></i> 
+                </div>
+                <h3>Graphics Design </h3>
+                <p>We analyis all form of data to make decison making easy and make work flow efficiently</p>
+                <a href="" class="btn">Start a project</a>
+            </div>
+        </div>
+        </section>
+
+        <section class="others">
+            <div class="sub-text-title">
+                <h2>Other <span> Services</span></h2> <br><br>
+            </div>
+            <div class="others-img">
+                <img src="./IMAGES/data science.png" alt=""><br><br>
+                <span class="circle-spin"></span>
+            </div>
+            <div class="others-text">
+                <h3>Data Analysis <span>Trainning</span> </h3>
+                <p>
+                    I'm passionate about helping people learn the skills they need to succed in the world of data analysis. My training courses focus on EXCEL,SPSS, and python for data analysis giving students a solid foundation to build on. At the end of the training, students are equiped with the tools to analyis data and interprete data and start their own data analysis journeys. And they receive a certificate of completion, so they can demonstrate theor skills to their potential employers or clients.
+            </div>
+            <div>
+                 <a href="#" class="btn">Enrol Now</a>
+            </div>
+        </section>
+
+
+        <!--------------------footer------------------>
+        <footer class="footer">
+            <div class="attribution">
+                <p>analyis with <i class="bx bx-heart"></i> by Opeyemi</p>
+            </div>
+            <div class="move-up">
+                <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+            </div>
+        </footer>
+
+        <!--------------------------JS for toggle menu------------------------------------>
+        <script>
+            var navMenu = document.getElementById ("navMenu");
+
+            function openMenu() {
+                navMenu.style.right = "0";
+            }
+
+            function closeMenu() {
+                navMenu.style.right = "-200px";
+            }
+        </script>
+    </body>
+</html>

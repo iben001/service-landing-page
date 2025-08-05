@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viiewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    </head>
+    <body>
+        <!----------------Header---------------->
+        <header class="header">
+            <a href="#"><img src="./IMAGES/ana-removebg-preview.png" alt="logo"></a>
+            <div class="navMenu" id="navMenu">
+                <i class='bx  bx-window-close' onclick="closeMenu()" ></i>  
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class='bx  bx-menu' onclick="openMenu()" ></i> 
+        </header>
+
+        <!----------------------------sub-header session----------------------------------------->
+        <section class="sub-header" id="sub-header">
+            <h2>Contact <span> Me!</span></h2>
+        </section>
+
+        <!----------------contact session------------------------>
+        <section class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.908928875192!2d3.289456073551432!3d7.136529615739042!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103a4dbce81f969d%3A0x44921051ae337c5b!2sOke-Ata%20Housing%20Estate!5e0!3m2!1sen!2sng!4v1754419220020!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <section class="contact" id="contact">
+            <div class="contact-text">
+                <h4 class="dot">Whatever your project may be...</h4>
+                <p>We analyis all form of data to make decison making easy and make work flow efficiently.</p>
+                <div class="list">
+                    <li><a href="#">+234904676767</a></li>
+                     <li><a href="#">oprben@gmail.com</a></li>
+                      <li><a href="#">Like, Share & Subscribe</a></li>
+                </div>
+                <div class="icons">
+                    <a href="#"><i class="bx bxl-facebook"></i></a>
+                    <a href="#"><i class="bx bxl-twitter"></i></a>
+                    <a href="#"><i class="bx bxl-snapchat"></i></a>
+                    <a href="#"><i class="bx bxl-youtube"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form action="">
+                    <input type="name" placeholder="Your Name" required>
+                     <input type="email" placeholder="Your Email" required>
+                      <input type="tel" placeholder="Your mobile Number" required>
+                      <textarea name="" id="" cols="35" rows="10" placeholder="How Can I Help You?" required></textarea>
+                      <input type="submit" value="Send Message" class="submit">
+                </form>
+            </div>
+        </section>
+
+        <!--------------------footer------------------>
+        <footer class="footer">
+            <div class="attribution">
+                <p>analyis with <i class="bx bx-heart"></i> by Opeyemi</p>
+            </div>
+            <div class="move-up">
+                <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+            </div>
+        </footer>
+
+        <!--------------------------JS for toggle menu------------------------------------>
+        <script>
+            var navMenu = document.getElementById ("navMenu");
+
+            function openMenu() {
+                navMenu.style.right = "0";
+            }
+
+            function closeMenu() {
+                navMenu.style.right = "-200px";
+            }
+        </script>
+    </body>
+</html>

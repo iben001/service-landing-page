@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viiewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    </head>
+    <body>
+        <!----------------Header---------------->
+        <header class="header">
+            <a href="#"><img src="./IMAGES/ana-removebg-preview.png" alt="logo"></a>
+            <div class="navMenu" id="navMenu">
+                <i class='bx  bx-window-close' onclick="closeMenu()" ></i>  
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class='bx  bx-menu' onclick="openMenu()" ></i> 
+        </header>
+
+        <!----------------------------sub-header session----------------------------------------->
+        <section class="sub-header" id="sub-header">
+            <h1><span>Recent</span> Projects</h1>
+        </section>
+
+       <!--------------Portfolio Session-------------->
+        <section class="portfolio" id="portfolio">
+            <div class="sub-text-title">
+            <h2><span>Data Analysis</span> Projects</h2>
+        </div>
+        <div class="portfolio-content">
+            <div class="row">
+                <img src="IMAGES/COLE.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>We analyis all form of data to make decison making easy and make work flow efficiently.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+            <div class="row">
+                <img src="IMAGES/TAP.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>We analyis all form of data to make decison making easy and make work flow efficiently.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section class="portfolio" id="portfolio">
+            <div class="sub-text-title">
+            <h2><span>Data Visualization</span> Projects</h2>
+        </div>
+        <div class="portfolio-content">
+            <div class="row">
+                <img src="IMAGES/SMOKE.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>We analyis all form of data to make decison making easy and make work flow efficiently.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+            <div class="row">
+                <img src="IMAGES/FEATHER.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>We analyis all form of data to make decison making easy and make work flow efficiently.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+        </div>
+        </section>
+
+
+        <section class="portfolio" id="portfolio">
+            <div class="sub-text-title">
+            <h2><span>Data Interpretation</span> Projects</h2>
+        </div>
+        <div class="portfolio-content">
+            <div class="row">
+                <img src="IMAGES/GOLD.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>We analyis all form of data to make decison making easy and make work flow efficiently.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+            <div class="row">
+                <img src="IMAGES/sport-removebg-preview.png" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>We analyis all form of data to make decison making easy and make work flow efficiently.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+        </div>
+        </section>
+        </section>
+
+
+        <!--------------------footer------------------>
+        <footer class="footer">
+            <div class="attribution">
+                <p>analyis with <i class="bx bx-heart"></i> by Opeyemi</p>
+            </div>
+            <div class="move-up">
+                <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+            </div>
+        </footer>
+
+        <!--------------------------JS for toggle menu------------------------------------>
+        <script>
+            var navMenu = document.getElementById ("navMenu");
+
+            function openMenu() {
+                navMenu.style.right = "0";
+            }
+
+            function closeMenu() {
+                navMenu.style.right = "-200px";
+            }
+        </script>
+    </body>
+</html>
